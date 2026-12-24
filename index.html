@@ -934,6 +934,7 @@
     <div class="sound-copy"><b>Branch soundtrack</b><span id="soundStatus">Tap to play music</span></div>
     <div class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
+  <!-- Add your soundtrack as assets/audio/branch-bgm.mp3. The loop attribute repeats it continuously. -->
   <audio id="backgroundMusic" src="assets/audio/branch-bgm.mp3" loop preload="none"></audio>
 
   <footer>
@@ -1046,6 +1047,7 @@
 
     // Background soundtrack. Browsers require a visitor tap before playing audio.
     const audio = document.getElementById('backgroundMusic');
+    audio.loop = true; // Repeat the soundtrack continuously while it is playing.
     const soundButton = document.getElementById('soundToggle');
     const soundStatus = document.getElementById('soundStatus');
     const soundBar = document.getElementById('soundBar');
