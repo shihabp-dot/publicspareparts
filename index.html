@@ -1,1100 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#a50919" />
-  <meta name="description" content="Public Spare Parts – Branch 1, Abu Dhabi. Toyota, Nissan, Mitsubishi, Korean vehicle parts, engine kits, batteries, oils and coolant. Contact our sales team." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="description" content="Public Spare Parts Branch 1 – Toyota, Nissan, Mitsubishi and Korean vehicle spare parts, engine parts, batteries, oils and coolant.">
   <title>Public Spare Parts | Branch 1</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --ink: #eef3f5;
-      --muted: #9baab2;
-      --bg: #0b1218;
-      --panel: #111d25;
-      --panel-2: #172630;
-      --line: rgba(220, 235, 240, .12);
-      --orange: #ff8a25;
-      --orange-2: #ffb05c;
-      --teal: #60d6c2;
-      --white: #fff;
-      --shadow: 0 24px 70px rgba(0,0,0,.34);
-      --radius: 22px;
-      --display: 'Barlow Condensed', Impact, sans-serif;
-      --body: 'DM Sans', Arial, sans-serif;
+    :root{--red:#d71936;--red-dark:#a90f27;--ink:#111318;--muted:#6b7280;--paper:#f5f6f8;--white:#fff;--line:#e7e8ec}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 36px));margin:auto}
+    .topbar{background:#0c0d10;color:#fff;font-size:12px;padding:10px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topbar a{color:#fff}.topbar a:hover{color:#ffb6c2}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid #eee}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.7px}.brand-mark{width:43px;height:43px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed";font-size:26px;font-weight:900;box-shadow:0 7px 18px #d719363b}
+    .brand-name{font-family:"Barlow Condensed";font-size:25px;line-height:.9;text-transform:uppercase}.brand-name small{display:block;font:700 10px Inter;letter-spacing:2px;color:var(--red);margin-top:5px}
+    .navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700}.navlinks a{transition:.2s}.navlinks a:hover{color:var(--red)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--red);color:#fff;padding:13px 19px;border-radius:8px;font-size:13px;font-weight:800;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 8px 20px #d719362b}
+    .nav-cta:hover,.btn:hover{background:var(--red-dark);transform:translateY(-2px)}
+    .menu-btn{display:none;background:#111;color:#fff;border:0;border-radius:8px;padding:10px 13px}
+    .hero{min-height:620px;position:relative;display:flex;align-items:center;overflow:hidden;background:#111;color:#fff}
+    .hero-bg{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(5,7,11,.9) 0%,rgba(5,7,11,.68) 52%,rgba(5,7,11,.25) 100%),url('assets/shop-wide.webp');background-size:cover;background-position:center;animation:heroDrift 24s ease-in-out infinite alternate}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,#111)}
+    @keyframes heroDrift{from{transform:scale(1)}to{transform:scale(1.09) translateX(-1.5%)}}
+    .hero-content{position:relative;z-index:2;padding:90px 0 115px;max-width:740px;animation:rise .9s both}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ffb8c3;font-size:11px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}
+    h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;margin:0}
+    h1{font-size:clamp(54px,8vw,96px);line-height:.91;letter-spacing:-1.8px;margin:20px 0}
+    h1 span{color:#ff334f;display:inline-block;animation:titlePulse 3.5s ease-in-out infinite}
+    @keyframes titlePulse{0%,100%{text-shadow:0 0 0 #ff334f00}50%{text-shadow:0 0 24px #ff334f77}}
+    .hero p{font-size:16px;line-height:1.8;color:#e1e3e8;max-width:560px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{background:transparent;border:1px solid #ffffff75;box-shadow:none}.btn-outline:hover{background:#fff;color:#111}
+    .hero-note{margin-top:34px;color:#d2d4d9;font-size:12px;letter-spacing:.4px}.hero-note strong{color:#fff}
+    .ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:13px 0;font-family:"Barlow Condensed";font-weight:800;font-size:17px;letter-spacing:1.4px}
+    .ticker-track{display:inline-block;min-width:200%;animation:marquee 26s linear infinite}.ticker span{padding:0 28px}.ticker b{color:#ffb7c1}
+    @keyframes marquee{to{transform:translateX(-50%)}}
+    section{padding:88px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}.kicker{font-size:11px;letter-spacing:2px;color:var(--red);font-weight:900;text-transform:uppercase;margin-bottom:10px}
+    h2{font-size:clamp(38px,5vw,58px);line-height:.95;letter-spacing:-.5px}.section-head p{max-width:440px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+    .brands-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .brand-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:27px 20px;min-height:145px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s;position:relative;overflow:hidden}
+    .brand-card:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:#d719360d;right:-32px;bottom:-40px;transition:.3s}
+    .brand-card:hover{transform:translateY(-7px);border-color:#f2a2af;box-shadow:0 16px 35px #161b2610}.brand-card:hover:after{transform:scale(1.6)}
+    .brand-card strong{font-family:"Barlow Condensed";font-size:27px;text-transform:uppercase}.brand-card small{font-size:11px;color:var(--muted);font-weight:600}
+    .brand-card .arrow{align-self:flex-end;color:var(--red);font-size:20px}
+    .products{background:#111318;color:#fff;position:relative;overflow:hidden}.products:before{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff0d;border-radius:50%;right:-180px;top:-230px;box-shadow:0 0 0 55px #ffffff06,0 0 0 110px #ffffff04}
+    .products .section-head p{color:#b8bbc4}.product-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .product{border:1px solid #ffffff1c;background:#1a1c23;border-radius:13px;padding:24px;min-height:160px;transition:.25s}
+    .product:hover{border-color:var(--red);transform:translateY(-5px);background:#20222b}.product-icon{width:42px;height:42px;border-radius:11px;background:#d7193625;color:#ff526a;display:grid;place-items:center;font-size:20px;margin-bottom:18px}
+    .product h3{font-size:23px;letter-spacing:.3px;margin-bottom:7px}.product p{margin:0;color:#b6bac4;font-size:12px;line-height:1.6}
+    .oil-strip{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.oil-strip span{border:1px solid #ffffff2c;padding:9px 13px;border-radius:30px;font-size:11px;color:#e3e4e8;font-weight:700}
+    .staff-section{background:#f1f2f5}.staff-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:stretch}
+    .staff-intro{background:var(--red);color:#fff;border-radius:18px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;min-height:430px;position:relative;overflow:hidden}
+    .staff-intro:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff35;border-radius:50%;right:-100px;bottom:-110px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 70px #ffffff0b}
+    .staff-intro .kicker{color:#ffd4da}.staff-intro h2{font-size:clamp(42px,5vw,62px)}.staff-intro p{font-size:13px;line-height:1.8;color:#ffe8eb;max-width:330px}
+    .staff-count{font-family:"Barlow Condensed";font-size:54px;font-weight:800;line-height:1}.staff-count small{font:700 11px Inter;display:block;letter-spacing:2px;text-transform:uppercase;margin-top:5px}
+    .staff-card{background:#fff;border:1px solid #e8e9ed;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px #1118270d;display:flex;flex-direction:column;min-height:430px}
+    .staff-visual{height:255px;position:relative;background:#e6e7eb;overflow:hidden;display:grid;place-items:center}
+    .staff-visual img{width:100%;height:100%;object-fit:cover;object-position:center 32%;animation:staffIn .55s both}
+    @keyframes staffIn{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:scale(1)}}
+    .blank-photo{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e9eaee,#d9dbe1);color:#9ca3af}
+    .blank-photo svg{width:72px;height:72px;opacity:.65}.photo-label{position:absolute;bottom:13px;left:14px;background:#111c;color:#fff;border-radius:5px;padding:6px 9px;font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    .staff-info{padding:22px 25px 24px;display:flex;flex-direction:column;flex:1}
+    .staff-role{font-size:10px;color:var(--red);letter-spacing:1.8px;font-weight:900;text-transform:uppercase;margin-bottom:5px}
+    .staff-info h3{font-size:34px;margin-bottom:7px}.staff-contact{font-size:12px;color:#687080;display:flex;gap:8px;align-items:center;margin:4px 0}
+    .staff-actions{display:flex;gap:9px;margin-top:auto;padding-top:18px;flex-wrap:wrap}.staff-actions a{flex:1;min-width:105px;text-align:center;border-radius:7px;padding:12px 10px;font-size:11px;font-weight:900}
+    .call-btn{background:#111318;color:#fff}.wa-btn{background:#e9f8ef;color:#16834b}.staff-controls{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+    .dots{display:flex;gap:7px}.dot{width:7px;height:7px;border:0;border-radius:10px;background:#c8cbd2;padding:0;cursor:pointer;transition:.2s}.dot.active{width:24px;background:var(--red)}
+    .arrows{display:flex;gap:8px}.arrow-btn{width:38px;height:38px;border-radius:50%;border:1px solid #ddd;background:#fff;cursor:pointer;font-size:18px;transition:.2s}.arrow-btn:hover{background:var(--red);color:#fff;border-color:var(--red)}
+    .shop-section{background:#fff}.shop-photo-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}
+    .shop-photo{height:320px;border-radius:14px;overflow:hidden;position:relative;background:#ddd}.shop-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.shop-photo:hover img{transform:scale(1.06)}
+    .shop-photo span{position:absolute;left:17px;bottom:17px;background:#111d;color:#fff;padding:9px 13px;border-radius:6px;font-size:10px;letter-spacing:1px;font-weight:800}
+    .contact-section{background:#111318;color:#fff;position:relative;overflow:hidden}.contact-section:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#111318 35%,#171920)}
+    .contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-panel{padding:28px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff08}
+    .contact-panel h3{font-size:27px;margin-bottom:18px}.contact-row{display:flex;gap:13px;align-items:center;padding:13px 0;border-bottom:1px solid #ffffff17;font-size:13px;color:#d8d9df}
+    .contact-row:last-child{border-bottom:0}.contact-icon{width:36px;height:36px;flex:0 0 36px;border-radius:9px;background:#d7193630;color:#ff6379;display:grid;place-items:center}
+    .contact-row small{display:block;color:#9da2ad;font-size:10px;margin-bottom:4px}.contact-row a:hover{color:#ff7185}
+    .map-btn{display:inline-flex;margin-top:18px;color:#fff;background:var(--red);border-radius:7px;padding:12px 16px;font-size:12px;font-weight:800}
+    footer{background:#090a0d;color:#a9acb5;padding:24px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner strong{color:#fff}
+    .music-control{position:fixed;z-index:30;right:18px;bottom:18px;display:flex;align-items:center;gap:10px;background:#111318;color:#fff;border:1px solid #ffffff24;padding:10px 14px 10px 10px;border-radius:50px;box-shadow:0 10px 30px #0004;cursor:pointer;font-size:11px;font-weight:800}
+    .music-icon{width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:14px}.music-control.playing .music-icon{animation:spin 4s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.navlinks{gap:14px}.navlinks a{font-size:11px}.staff-wrap{grid-template-columns:1fr 1.2fr}.staff-intro{min-height:410px}}
+    @media(max-width:680px){
+      .topbar .container{justify-content:center;text-align:center}.topbar .container span:first-child{display:none}
+      .nav{height:66px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;padding:18px;box-shadow:0 14px 22px #0001;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:8px 5px;font-size:13px}.nav-cta{display:none}
+      .hero{min-height:590px}.hero-content{padding:75px 0 100px}.hero p{font-size:14px}.hero-actions .btn{flex:1}
+      section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:14px}.brands-grid{grid-template-columns:repeat(2,1fr);gap:10px}.brand-card{min-height:125px;padding:19px 16px}.brand-card strong{font-size:23px}
+      .product-grid{grid-template-columns:1fr 1fr;gap:10px}.product{padding:18px;min-height:150px}.product h3{font-size:20px}
+      .staff-wrap{grid-template-columns:1fr;gap:14px}.staff-intro{min-height:245px;padding:26px}.staff-intro p{margin-bottom:18px}.staff-card{min-height:0}.staff-visual{height:300px}.staff-info{padding:20px}
+      .shop-photo-grid{grid-template-columns:1fr}.shop-photo{height:250px}.contact-grid{grid-template-columns:1fr}.contact-panel{padding:22px}
     }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--bg);
-      font-family: var(--body);
-      overflow-x: hidden;
-    }
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse at 10% 12%, rgba(255,138,37,.10), transparent 36%),
-        radial-gradient(ellipse at 88% 38%, rgba(96,214,194,.08), transparent 32%),
-        linear-gradient(150deg, #0b1218, #101b23 55%, #0a1117);
-    }
-    a { color: inherit; text-decoration: none; }
-    button { font: inherit; }
-    img { display: block; max-width: 100%; }
-    .container { width: min(1160px, calc(100% - 42px)); margin-inline: auto; }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 9px;
-      color: var(--orange-2); font-size: 11px; font-weight: 800;
-      letter-spacing: .19em; text-transform: uppercase;
-    }
-    .eyebrow::before { content: ''; width: 24px; height: 2px; background: var(--orange); }
-    .section-head { margin-bottom: 28px; }
-    .section-head h2 {
-      margin: 9px 0 8px; font: 800 clamp(36px, 5vw, 58px)/.95 var(--display);
-      letter-spacing: .01em; text-transform: uppercase;
-    }
-    .section-head p { max-width: 600px; margin: 0; color: var(--muted); line-height: 1.7; font-size: 14px; }
-
-    /* Header */
-    .top-strip {
-      background: #070d12; border-bottom: 1px solid rgba(255,255,255,.07);
-      color: #b6c2c8; font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
-    }
-    .top-strip-inner { min-height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .top-strip strong { color: var(--orange-2); font-weight: 800; }
-    .top-strip a { transition: color .2s ease; }
-    .top-strip a:hover { color: var(--white); }
-    .site-header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(10,17,23,.86); border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-    }
-    .nav-wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
-    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-    .brand-mark {
-      width: 44px; height: 44px; flex: 0 0 44px; display: grid; place-items: center;
-      color: #101820; background: linear-gradient(145deg, #ffc17b, var(--orange));
-      clip-path: polygon(20% 0, 80% 0, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0 80%, 0 20%);
-      font: 900 22px/1 var(--display); box-shadow: 0 5px 22px rgba(255,138,37,.2);
-    }
-    .brand-copy { min-width: 0; }
-    .brand-copy b { display: block; font: 800 21px/.95 var(--display); letter-spacing: .04em; white-space: nowrap; }
-    .brand-copy span { display: block; margin-top: 5px; color: #91a1aa; font-size: 9px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
-    .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.3vw, 30px); color: #b9c5ca; font-size: 12px; font-weight: 700; }
-    .nav-links a { transition: color .2s ease; }
-    .nav-links a:hover { color: var(--orange-2); }
-    .nav-call {
-      min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
-      padding: 0 16px; border: 1px solid rgba(255,138,37,.45); border-radius: 999px;
-      color: #171d21; background: linear-gradient(110deg, #ffc17b, var(--orange));
-      font-size: 11px; font-weight: 900; letter-spacing: .07em; text-transform: uppercase;
-      box-shadow: 0 8px 28px rgba(255,138,37,.16); transition: transform .25s ease, box-shadow .25s ease;
-    }
-    .nav-call:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(255,138,37,.25); }
-    .menu-toggle { display: none; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 12px; width: 43px; height: 43px; }
-
-    /* Hero */
-    .hero { position: relative; isolation: isolate; min-height: 610px; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid var(--line); }
-    .hero::before {
-      content: ''; position: absolute; inset: 0; z-index: -3;
-      background:
-        radial-gradient(ellipse at 72% 44%, rgba(255,138,37,.18), transparent 35%),
-        repeating-linear-gradient(135deg, transparent 0 46px, rgba(255,255,255,.018) 47px 48px),
-        linear-gradient(115deg, #0a1117 5%, #18252d 62%, #101820 100%);
-    }
-    .hero-photos { position: absolute; inset: 0; z-index: -2; overflow: hidden; opacity: .46; }
-    .hero-photos img {
-      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-      opacity: 0; transform: scale(1.07); filter: saturate(.8) contrast(1.08);
-      transition: opacity 1.6s ease; animation: photoDrift 18s ease-in-out infinite alternate;
-    }
-    .hero-photos img.active { opacity: .72; }
-    .hero-photos::after {
-      content: ''; position: absolute; inset: 0;
-      background: linear-gradient(90deg, rgba(7,14,19,.96) 0%, rgba(7,14,19,.79) 48%, rgba(7,14,19,.37) 100%),
-                  linear-gradient(0deg, var(--bg), transparent 33%);
-    }
-    @keyframes photoDrift { to { transform: scale(1.17) translate3d(-1.2%, .8%, 0); } }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr); align-items: center; gap: 40px; padding-block: 72px 86px; }
-    .hero-copy { position: relative; z-index: 2; }
-    .branch-pill {
-      display: inline-flex; align-items: center; gap: 9px; padding: 8px 13px;
-      border: 1px solid rgba(255,255,255,.18); border-radius: 999px;
-      background: rgba(8,15,20,.45); color: #d7e0e4; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase;
-      backdrop-filter: blur(10px);
-    }
-    .branch-pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 5px rgba(96,214,194,.12), 0 0 16px var(--teal); }
-    .hero h1 {
-      margin: 23px 0 16px; max-width: 740px;
-      font: 900 clamp(58px, 8.2vw, 104px)/.82 var(--display);
-      letter-spacing: -.015em; text-transform: uppercase;
-    }
-    .hero h1 .line { display: block; overflow: hidden; padding-bottom: .08em; }
-    .hero h1 .line span { display: inline-block; animation: titleRise .9s cubic-bezier(.2,.75,.2,1) both; }
-    .hero h1 .line:nth-child(2) span { animation-delay: .14s; }
-    .hero h1 .line:nth-child(3) span { animation-delay: .28s; }
-    .hero h1 em { color: var(--orange); font-style: normal; text-shadow: 0 0 28px rgba(255,138,37,.18); }
-    @keyframes titleRise { from { transform: translateY(115%); opacity: .2; } to { transform: translateY(0); opacity: 1; } }
-    .hero-lead { max-width: 540px; margin: 0; color: #b7c4ca; font-size: 15px; line-height: 1.8; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-    .btn {
-      min-height: 49px; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      padding: 0 19px; border-radius: 12px; border: 1px solid transparent;
-      font-size: 11px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase;
-      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease, background .22s ease;
-    }
-    .btn:hover { transform: translateY(-3px); }
-    .btn-primary { color: #1a2023; background: linear-gradient(110deg, #ffc17b, var(--orange)); box-shadow: 0 10px 26px rgba(255,138,37,.18); }
-    .btn-primary:hover { box-shadow: 0 16px 34px rgba(255,138,37,.3); }
-    .btn-outline { color: #f4f7f8; background: rgba(255,255,255,.055); border-color: rgba(255,255,255,.19); backdrop-filter: blur(8px); }
-    .btn-outline:hover { border-color: var(--teal); background: rgba(96,214,194,.08); }
-    .hero-stats { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 39px; }
-    .hero-stat { border-left: 2px solid var(--orange); padding-left: 11px; }
-    .hero-stat b { display: block; font: 800 28px/.95 var(--display); }
-    .hero-stat span { display: block; margin-top: 5px; color: #9babb3; font-size: 9px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-    .hero-side { justify-self: end; width: min(100%, 380px); position: relative; }
-    .feature-panel {
-      position: relative; padding: 23px; border: 1px solid rgba(255,255,255,.16); border-radius: 23px;
-      background: linear-gradient(145deg, rgba(20,34,43,.88), rgba(10,18,24,.82));
-      box-shadow: var(--shadow); backdrop-filter: blur(16px); overflow: hidden;
-      animation: panelFloat 6s ease-in-out infinite;
-    }
-    .feature-panel::before { content: ''; position: absolute; width: 160px; height: 160px; top: -75px; right: -60px; border: 1px solid rgba(255,138,37,.3); border-radius: 50%; box-shadow: 0 0 0 16px rgba(255,138,37,.04), 0 0 0 32px rgba(255,138,37,.025); }
-    @keyframes panelFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
-    .feature-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: relative; }
-    .feature-top small { color: var(--teal); font-size: 9px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
-    .feature-top span { color: #97a7af; font: 700 13px var(--display); }
-    .feature-panel h3 { position: relative; margin: 25px 0 8px; font: 800 37px/.95 var(--display); text-transform: uppercase; }
-    .feature-panel p { position: relative; margin: 0; color: #aebbc1; font-size: 12px; line-height: 1.7; }
-    .feature-list { display: grid; gap: 12px; margin-top: 22px; }
-    .feature-row { display: flex; align-items: center; gap: 11px; color: #e3eaed; font-size: 11px; font-weight: 700; }
-    .feature-check { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 8px; background: rgba(96,214,194,.12); color: var(--teal); }
-    .hero-decoration { position: absolute; right: 4%; bottom: -45px; width: 330px; height: 120px; pointer-events: none; opacity: .15; border: 1px solid var(--orange); transform: skewX(-25deg); }
-
-    /* Brand / vehicle strip */
-    .vehicle-strip { background: #111c24; border-bottom: 1px solid var(--line); }
-    .vehicle-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 83px; }
-    .vehicle-label { color: #91a1a9; font-size: 9px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
-    .vehicle-brands { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: clamp(16px, 4vw, 44px); }
-    .vehicle-brands span { color: #e1e8eb; font: 800 22px/.9 var(--display); letter-spacing: .04em; opacity: .85; transition: color .2s ease, transform .2s ease; }
-    .vehicle-brands span:hover { color: var(--orange-2); transform: translateY(-2px); }
-
-    /* Products */
-    .products-section { padding-block: 94px 86px; }
-    .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-    .product-card {
-      min-height: 190px; position: relative; padding: 21px; overflow: hidden;
-      border: 1px solid var(--line); border-radius: 18px;
-      background: linear-gradient(145deg, rgba(25,40,49,.93), rgba(15,26,34,.92));
-      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
-    }
-    .product-card:hover { transform: translateY(-7px); border-color: rgba(255,138,37,.5); box-shadow: 0 20px 42px rgba(0,0,0,.24); }
-    .product-card::after { content: ''; position: absolute; right: -26px; bottom: -42px; width: 115px; height: 115px; border: 1px solid rgba(255,255,255,.07); border-radius: 50%; box-shadow: 0 0 0 14px rgba(255,255,255,.018), 0 0 0 29px rgba(255,255,255,.012); transition: transform .4s ease; }
-    .product-card:hover::after { transform: scale(1.18); }
-    .product-icon { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 13px; background: rgba(255,138,37,.12); color: var(--orange-2); margin-bottom: 23px; }
-    .product-icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-    .product-card h3 { margin: 0 0 8px; font: 800 24px/.95 var(--display); text-transform: uppercase; }
-    .product-card p { max-width: 220px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.65; }
-    .product-number { position: absolute; top: 18px; right: 20px; color: rgba(255,255,255,.18); font: 800 25px var(--display); }
-    .product-note { display: flex; align-items: center; gap: 11px; margin-top: 18px; padding: 15px 18px; border: 1px solid rgba(96,214,194,.19); border-radius: 14px; background: rgba(96,214,194,.055); color: #c1d8d7; font-size: 11px; line-height: 1.6; }
-    .product-note b { color: var(--teal); }
-
-    /* Oils / featured brands */
-    .fluids-section { padding-block: 76px; background: linear-gradient(115deg, rgba(255,138,37,.055), transparent 55%), #101b23; border-block: 1px solid var(--line); }
-    .fluids-layout { display: grid; grid-template-columns: .95fr 1.05fr; gap: 48px; align-items: center; }
-    .fluid-visual { min-height: 315px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 24px; background: radial-gradient(ellipse at 50% 46%, rgba(255,138,37,.16), transparent 48%), linear-gradient(145deg,#172832,#0b141b); }
-    .fluid-visual::before, .fluid-visual::after { content: ''; position: absolute; border: 1px solid rgba(255,138,37,.24); border-radius: 50%; animation: orbit 18s linear infinite; }
-    .fluid-visual::before { width: 220px; height: 220px; }
-    .fluid-visual::after { width: 285px; height: 285px; animation-direction: reverse; animation-duration: 24s; border-style: dashed; opacity: .65; }
-    @keyframes orbit { to { transform: rotate(360deg); } }
-    .oil-can { position: relative; z-index: 1; width: 118px; height: 190px; border-radius: 20px 20px 14px 14px; background: linear-gradient(90deg,#c85e13,#ff982f 35%,#c9580d 70%,#7f3510); transform: rotate(-8deg); box-shadow: 22px 22px 45px rgba(0,0,0,.36), inset 8px 0 12px rgba(255,255,255,.15); }
-    .oil-can::before { content: ''; position: absolute; top: -17px; left: 43px; width: 35px; height: 24px; border-radius: 7px 7px 0 0; background: #20282c; box-shadow: inset 0 5px 0 rgba(255,255,255,.1); }
-    .oil-can::after { content: 'ENGINE\A OIL'; white-space: pre; position: absolute; left: 10px; right: 10px; top: 62px; padding: 12px 3px; border-radius: 6px; color: #20262a; background: linear-gradient(100deg,#f7eee0,#fff 60%,#e2d4bb); font: 900 22px/.9 var(--display); text-align: center; letter-spacing: .02em; }
-    .oil-can span { position: absolute; z-index: 2; left: 0; right: 0; bottom: 26px; color: #fff0df; font: 800 9px var(--body); text-align: center; letter-spacing: .16em; }
-    .fluids-content .section-head { margin-bottom: 20px; }
-    .brand-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-    .brand-chip { min-height: 42px; display: inline-flex; align-items: center; padding: 0 16px; border: 1px solid var(--line); border-radius: 10px; color: #e7eef0; background: rgba(255,255,255,.045); font-size: 12px; font-weight: 800; letter-spacing: .04em; transition: border-color .2s ease, color .2s ease, transform .2s ease; }
-    .brand-chip:hover { color: var(--orange-2); border-color: rgba(255,138,37,.45); transform: translateY(-2px); }
-    .fluid-types { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .fluid-types span { padding: 7px 10px; border-radius: 7px; color: #aebbc1; background: rgba(255,255,255,.055); font-size: 10px; font-weight: 700; }
-
-    /* Staff */
-    .staff-section { padding-block: 94px 100px; }
-    .staff-head-row { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
-    .staff-head-row .section-head { margin-bottom: 0; }
-    .slider-controls { display: flex; align-items: center; gap: 9px; padding-bottom: 7px; }
-    .slider-arrow { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 13px; color: #eaf0f2; background: var(--panel); cursor: pointer; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
-    .slider-arrow:hover { background: var(--orange); color: #111820; border-color: var(--orange); transform: translateY(-2px); }
-    .staff-slider { position: relative; overflow: hidden; margin-top: 30px; border: 1px solid var(--line); border-radius: 24px; background: linear-gradient(135deg, rgba(22,37,46,.97), rgba(12,22,29,.98)); box-shadow: var(--shadow); }
-    .staff-track { display: flex; transition: transform .7s cubic-bezier(.2,.8,.2,1); will-change: transform; }
-    .staff-slide { flex: 0 0 100%; min-width: 0; display: grid; grid-template-columns: minmax(230px, .77fr) minmax(0, 1fr); align-items: stretch; }
-    .staff-photo-wrap { min-height: 380px; position: relative; overflow: hidden; background: linear-gradient(145deg,#263943,#101a22); }
-    .staff-photo-wrap::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg,transparent 58%,rgba(13,23,30,.45)), linear-gradient(0deg,rgba(13,23,30,.3),transparent 40%); }
-    .staff-photo { width: 100%; height: 100%; min-height: 380px; object-fit: cover; object-position: center 34%; transition: transform 1.1s cubic-bezier(.2,.8,.2,1); }
-    .staff-slide.active .staff-photo { transform: scale(1.035); }
-    .photo-placeholder { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(circle at 50% 42%,rgba(255,138,37,.11),transparent 33%), repeating-linear-gradient(135deg,transparent 0 25px,rgba(255,255,255,.022) 26px 27px),linear-gradient(145deg,#1d303a,#101a21); }
-    .photo-placeholder svg { width: 83px; height: 83px; opacity: .18; stroke: #d9e2e5; fill: none; stroke-width: 1.1; }
-    .photo-placeholder span { position: absolute; bottom: 20px; color: rgba(228,237,240,.36); font-size: 9px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
-    .staff-content { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(24px, 5vw, 54px); }
-    .staff-index { color: var(--teal); font: 700 13px var(--display); letter-spacing: .17em; }
-    .staff-name { position: relative; display: inline-block; margin: 12px 0 7px; font: 900 clamp(43px, 6.5vw, 75px)/.9 var(--display); letter-spacing: .015em; text-transform: uppercase; }
-    .staff-slide.active .staff-name { animation: staffNameIn .62s cubic-bezier(.16,.8,.25,1) both; }
-    @keyframes staffNameIn { from { opacity: 0; transform: translateX(28px); filter: blur(8px); letter-spacing: .14em; } to { opacity: 1; transform: translateX(0); filter: blur(0); letter-spacing: .015em; } }
-    .staff-role { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-    .staff-rule { width: 58px; height: 3px; margin: 24px 0; background: linear-gradient(90deg,var(--orange),transparent); }
-    .staff-phone-label { color: #81929b; font-size: 9px; font-weight: 900; letter-spacing: .18em; text-transform: uppercase; }
-    .staff-phone { margin-top: 6px; color: #f4f7f8; font: 700 27px var(--display); letter-spacing: .05em; }
-    .staff-email { min-height: 20px; margin-top: 6px; color: #a8b7be; font-size: 11px; overflow-wrap: anywhere; }
-    .staff-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    .staff-actions .btn { min-height: 46px; padding-inline: 16px; }
-    .btn-whatsapp { color: #061b16; background: linear-gradient(110deg,#a2f0c3,#48d68b); box-shadow: 0 9px 25px rgba(72,214,139,.14); }
-    .btn-mail { color: #e8eff1; background: rgba(255,255,255,.045); border-color: var(--line); }
-    .slider-bottom { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; border-top: 1px solid var(--line); background: rgba(5,12,17,.32); }
-    .slide-dots { display: flex; align-items: center; gap: 7px; }
-    .slide-dot { width: 7px; height: 7px; border: 0; border-radius: 999px; background: #51616a; cursor: pointer; padding: 0; transition: width .3s ease, background .3s ease; }
-    .slide-dot.active { width: 25px; background: var(--orange); }
-    .slide-counter { color: #87969e; font: 700 12px var(--display); letter-spacing: .12em; }
-    .staff-hint { margin: 14px 2px 0; color: #82929a; font-size: 10px; text-align: center; }
-
-    /* Contact */
-    .contact-section { padding-block: 78px 90px; background: linear-gradient(125deg,rgba(96,214,194,.055),transparent 55%),#101b23; border-top: 1px solid var(--line); }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    .contact-card { position: relative; min-height: 210px; padding: 26px; border: 1px solid var(--line); border-radius: 20px; background: rgba(17,29,37,.86); overflow: hidden; }
-    .contact-card::after { content: ''; position: absolute; width: 150px; height: 150px; right: -56px; bottom: -74px; border: 1px solid rgba(96,214,194,.22); border-radius: 50%; box-shadow: 0 0 0 14px rgba(96,214,194,.035),0 0 0 28px rgba(96,214,194,.02); }
-    .contact-card h3 { margin: 13px 0 7px; font: 800 29px/.95 var(--display); text-transform: uppercase; }
-    .contact-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
-    .contact-card .contact-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; position: relative; z-index: 1; }
-    .contact-card .btn { min-height: 42px; padding-inline: 13px; font-size: 10px; }
-    .contact-icon { color: var(--teal); font-size: 21px; }
-    .map-card { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 125px; }
-    .map-card h3 { margin: 0 0 7px; }
-    .map-card p { max-width: 500px; }
-    .map-card .btn { flex: 0 0 auto; }
-
-    /* Sound and footer */
-    .sound-bar { position: fixed; z-index: 60; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 10px; padding: 9px 13px 9px 10px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; color: #eff5f6; background: rgba(12,22,29,.92); box-shadow: 0 10px 36px rgba(0,0,0,.35); backdrop-filter: blur(16px); }
-    .sound-toggle { width: 35px; height: 35px; display: grid; place-items: center; border: 0; border-radius: 50%; color: #182026; background: var(--orange); cursor: pointer; font-size: 15px; }
-    .sound-copy { display: grid; gap: 2px; }
-    .sound-copy b { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
-    .sound-copy span { color: #91a1a9; font-size: 9px; }
-    .sound-bars { display: flex; align-items: center; gap: 2px; height: 16px; margin-left: 2px; }
-    .sound-bars i { width: 2px; height: 4px; border-radius: 2px; background: var(--teal); }
-    .sound-bar.playing .sound-bars i { animation: equalize .65s ease-in-out infinite alternate; }
-    .sound-bars i:nth-child(2) { animation-delay: -.2s; }.sound-bars i:nth-child(3) { animation-delay: -.4s; }.sound-bars i:nth-child(4) { animation-delay: -.1s; }
-    @keyframes equalize { to { height: 15px; } }
-    footer { padding-block: 28px 34px; background: #080e13; border-top: 1px solid var(--line); }
-    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 18px; color: #82919a; font-size: 10px; }
-    .footer-inner strong { color: #dbe4e7; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 17px; }
-    .footer-links a:hover { color: var(--orange-2); }
-    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 900px) {
-      .nav-links { gap: 14px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
-      .hero-side { justify-self: start; width: min(100%, 480px); }
-      .hero { min-height: unset; }
-      .products-grid { grid-template-columns: repeat(2,1fr); }
-      .fluids-layout { grid-template-columns: .8fr 1.2fr; gap: 28px; }
-      .staff-slide { grid-template-columns: minmax(190px,.7fr) minmax(0,1fr); }
-      .staff-photo-wrap,.staff-photo { min-height: 350px; }
-    }
-    @media (max-width: 680px) {
-      .container { width: min(100% - 30px, 540px); }
-      .top-strip-inner { min-height: 32px; font-size: 9px; }
-      .top-strip-inner span:last-child { display: none; }
-      .nav-wrap { min-height: 67px; gap: 10px; }
-      .brand-mark { width: 39px; height: 39px; flex-basis: 39px; font-size: 20px; }
-      .brand-copy b { font-size: 19px; }
-      .brand-copy span { font-size: 8px; }
-      .menu-toggle { display: grid; place-items: center; order: 3; }
-      .nav-call { min-height: 39px; padding-inline: 12px; font-size: 9px; margin-left: auto; }
-      .nav-links {
-        display: none; position: absolute; top: calc(100% + 1px); left: 0; right: 0; padding: 14px 18px 18px;
-        background: rgba(10,17,23,.98); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px rgba(0,0,0,.25);
-      }
-      .nav-links.open { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
-      .nav-links a { padding: 13px 7px; border-bottom: 1px solid rgba(255,255,255,.06); }
-      .hero-grid { padding-block: 56px 65px; gap: 30px; }
-      .hero h1 { font-size: clamp(56px, 15vw, 82px); margin-top: 20px; }
-      .hero-lead { font-size: 13px; }
-      .hero-stats { gap: 19px; margin-top: 29px; }
-      .hero-stat b { font-size: 25px; }
-      .feature-panel { padding: 19px; }
-      .feature-panel h3 { font-size: 32px; margin-top: 20px; }
-      .vehicle-inner { display: block; padding-block: 18px; }
-      .vehicle-brands { justify-content: space-between; gap: 14px; margin-top: 13px; }
-      .vehicle-brands span { font-size: 19px; }
-      .products-section { padding-block: 68px 62px; }
-      .section-head h2 { font-size: 43px; }
-      .products-grid { gap: 10px; }
-      .product-card { min-height: 177px; padding: 16px; border-radius: 15px; }
-      .product-icon { width: 38px; height: 38px; margin-bottom: 19px; }
-      .product-card h3 { font-size: 21px; }
-      .product-card p { font-size: 10px; }
-      .product-note { align-items: flex-start; font-size: 10px; }
-      .fluids-section { padding-block: 60px; }
-      .fluids-layout { grid-template-columns: 1fr; gap: 26px; }
-      .fluid-visual { min-height: 245px; order: 2; }
-      .oil-can { transform: scale(.82) rotate(-8deg); }
-      .staff-section { padding-block: 70px 76px; }
-      .staff-head-row { align-items: flex-start; }
-      .staff-head-row .section-head p { max-width: 350px; }
-      .slider-controls { padding-top: 10px; }
-      .slider-arrow { width: 38px; height: 38px; }
-      .staff-slider { margin-top: 22px; border-radius: 18px; }
-      .staff-slide { grid-template-columns: 1fr; }
-      .staff-photo-wrap { min-height: 0; height: 300px; }
-      .staff-photo { min-height: 0; height: 300px; object-position: center 30%; }
-      .staff-photo-wrap::before { background: linear-gradient(0deg,rgba(13,23,30,.7),transparent 45%); }
-      .staff-content { padding: 25px 23px 27px; }
-      .staff-name { font-size: 58px; }
-      .staff-rule { margin: 18px 0; }
-      .staff-actions { width: 100%; }
-      .staff-actions .btn { flex: 1 1 135px; }
-      .slider-bottom { padding: 13px 16px; }
-      .staff-hint { font-size: 9px; }
-      .contact-section { padding-block: 62px 72px; }
-      .contact-grid { grid-template-columns: 1fr; gap: 12px; }
-      .contact-card { min-height: 190px; padding: 22px; }
-      .map-card { grid-column: auto; align-items: flex-start; flex-direction: column; gap: 16px; }
-      .sound-bar { right: 10px; bottom: 10px; padding: 7px 10px 7px 7px; }
-      .sound-toggle { width: 32px; height: 32px; }
-      .sound-copy b { font-size: 8px; }
-      .sound-copy span { font-size: 8px; }
-      footer { padding-bottom: 75px; }
-      .footer-inner { align-items: flex-start; flex-direction: column; }
-    }
-    @media (max-width: 380px) {
-      .brand-copy b { font-size: 17px; }
-      .brand-copy span { letter-spacing: .14em; }
-      .nav-call { font-size: 8px; padding-inline: 9px; }
-      .hero-actions .btn { flex: 1 1 100%; }
-      .products-grid { grid-template-columns: 1fr 1fr; }
-      .product-card { min-height: 188px; }
-      .staff-head-row { display: block; }
-      .slider-controls { justify-content: flex-end; }
-      .staff-name { font-size: 52px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-      .reveal { opacity: 1; transform: none; }
-    }
-
-    /* Redline theme refresh: deep charcoal with racing-red highlights. */
-    :root {
-      --bg: #0c090d;
-      --panel: #1b1116;
-      --panel-2: #28151c;
-      --line: rgba(255, 220, 225, .14);
-      --orange: #e51b32;
-      --orange-2: #ff5367;
-      --teal: #ff8794;
-      --shadow: 0 26px 80px rgba(0,0,0,.48), 0 0 38px rgba(229,27,50,.09);
-    }
-    body::before {
-      background:
-        radial-gradient(ellipse at 8% 14%, rgba(229,27,50,.20), transparent 34%),
-        radial-gradient(ellipse at 92% 42%, rgba(147,12,34,.19), transparent 32%),
-        linear-gradient(150deg, #09080b, #1b0d13 54%, #09080b);
-    }
-    .top-strip { background: #13080c; }
-    .site-header { background: rgba(16,8,12,.90); border-bottom-color: rgba(255,83,103,.22); }
-    .brand-mark { color: #fff; background: linear-gradient(145deg, #ff7886, #c90827 72%); box-shadow: 0 7px 26px rgba(229,27,50,.32); }
-    .nav-call { color: #fff; border-color: rgba(255,83,103,.58); background: linear-gradient(110deg,#ff586d,#c90827); box-shadow: 0 9px 30px rgba(229,27,50,.24); }
-    .nav-call:hover { box-shadow: 0 13px 36px rgba(229,27,50,.36); }
-    .hero::before {
-      background:
-        radial-gradient(ellipse at 72% 44%, rgba(229,27,50,.28), transparent 36%),
-        repeating-linear-gradient(135deg, transparent 0 46px, rgba(255,255,255,.018) 47px 48px),
-        linear-gradient(115deg, #09080b 5%, #271017 62%, #100b10 100%);
-    }
-    .hero-photos::after {
-      background: linear-gradient(90deg, rgba(9,7,10,.97) 0%, rgba(20,8,13,.82) 48%, rgba(35,7,16,.45) 100%),
-                  linear-gradient(0deg, var(--bg), transparent 33%);
-    }
-    .vehicle-strip { background: #160d12; }
-    .product-card { background: linear-gradient(145deg, rgba(43,18,27,.96), rgba(22,12,17,.95)); }
-    .product-icon { background: rgba(229,27,50,.15); color: #ff7585; }
-    .fluids-section { background: linear-gradient(115deg, rgba(229,27,50,.11), transparent 55%), #160d12; }
-    .fluid-visual { background: radial-gradient(ellipse at 50% 46%, rgba(229,27,50,.23), transparent 48%), linear-gradient(145deg,#28121b,#10090e); }
-    .brand-chip { border-color: rgba(255,83,103,.24); }
-    .brand-chip:hover { border-color: var(--orange-2); color: #fff; }
-    .contact-section { background: linear-gradient(125deg,rgba(229,27,50,.10),transparent 55%),#160d12; }
-    .contact-card { background: rgba(31,14,21,.91); }
-    .contact-card::after { border-color: rgba(255,83,103,.25); box-shadow: 0 0 0 14px rgba(229,27,50,.045),0 0 0 28px rgba(229,27,50,.025); }
-    .contact-icon { color: var(--orange-2); }
-    .btn-primary { color: #fff; background: linear-gradient(110deg,#ff6678,#c90827); box-shadow: 0 10px 28px rgba(229,27,50,.24); }
-    .btn-primary:hover { box-shadow: 0 13px 34px rgba(229,27,50,.36); }
-    .sound-bar { border-color: rgba(255,83,103,.28); background: rgba(23,10,15,.94); }
-    .sound-toggle { color: #fff; background: linear-gradient(140deg,#ff7180,#cc0929); box-shadow: 0 5px 18px rgba(229,27,50,.3); }
-    .sound-bars i { background: #ff6678; }
-    footer { background: #10080c; }
-
-    /* Sales-team carousel: portrait spotlight, red energy frame, and staged reveals. */
-    .staff-section {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 12% 28%, rgba(229,27,50,.16), transparent 34%),
-        radial-gradient(ellipse at 92% 70%, rgba(145,8,31,.14), transparent 31%);
-    }
-    .staff-section::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      opacity: .24;
-      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-      background-size: 52px 52px;
-      mask-image: linear-gradient(90deg, black, transparent 85%);
-    }
-    .staff-head-row .section-head h2 { text-shadow: 0 5px 26px rgba(229,27,50,.18); }
-    .staff-head-row .eyebrow { color: #ff8692; }
-    .slider-arrow {
-      border-color: rgba(255,83,103,.25);
-      background: linear-gradient(145deg,#29131c,#160c11);
-      box-shadow: 0 8px 22px rgba(0,0,0,.22);
-    }
-    .slider-arrow:hover { background: linear-gradient(145deg,#ff6375,#c90827); color: #fff; border-color: #ff7180; }
-    .staff-slider {
-      border: 1px solid rgba(255,83,103,.38);
-      border-radius: 30px;
-      background: linear-gradient(125deg,rgba(37,13,22,.99),rgba(15,10,15,.99));
-      box-shadow: 0 28px 90px rgba(0,0,0,.52), 0 0 0 1px rgba(229,27,50,.09), 0 0 44px rgba(229,27,50,.14);
-    }
-    .staff-slider::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: 5;
-      pointer-events: none;
-      border-radius: inherit;
-      box-shadow: inset 0 0 0 1px rgba(255,120,135,.17), inset 0 0 52px rgba(229,27,50,.07);
-    }
-    .staff-track { transition: transform .82s cubic-bezier(.18,.84,.18,1); }
-    .staff-slide { grid-template-columns: minmax(260px,.88fr) minmax(0,1.12fr); }
-    .staff-photo-wrap {
-      min-height: 430px;
-      background: radial-gradient(circle at 50% 40%,#571724,#1a0d13 68%);
-    }
-    .staff-photo-wrap::before {
-      background: linear-gradient(90deg,transparent 60%,rgba(17,8,13,.78)), linear-gradient(0deg,rgba(17,8,13,.62),transparent 47%);
-    }
-    .staff-photo-wrap::after {
-      content: '';
-      position: absolute;
-      inset: 14px;
-      z-index: 2;
-      pointer-events: none;
-      border: 1px solid rgba(255,126,140,.42);
-      border-radius: 18px;
-      box-shadow: inset 0 0 28px rgba(229,27,50,.12), 0 0 24px rgba(229,27,50,.08);
-    }
-    .staff-photo {
-      min-height: 430px;
-      object-position: center 30%;
-      filter: saturate(1.04) contrast(1.04);
-      transform: scale(1.01);
-    }
-    .staff-slide.active .staff-photo { transform: scale(1.075); }
-    .photo-placeholder {
-      background: radial-gradient(circle at 50% 38%,rgba(255,83,103,.28),transparent 36%), repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.035) 23px 24px),linear-gradient(145deg,#42131f,#160b11);
-    }
-    .photo-placeholder svg { width: 100px; height: 100px; opacity: .30; stroke: #ff9aa5; }
-    .photo-placeholder span { bottom: 28px; padding: 9px 13px; border: 1px solid rgba(255,119,136,.3); border-radius: 999px; color: rgba(255,219,223,.62); background: rgba(22,7,12,.42); backdrop-filter: blur(8px); }
-    .staff-content {
-      position: relative;
-      align-items: flex-start;
-      padding: clamp(28px,5.2vw,62px);
-      background: radial-gradient(ellipse at 88% 18%,rgba(229,27,50,.13),transparent 40%), linear-gradient(145deg,rgba(40,13,22,.74),rgba(17,10,15,.96));
-    }
-    .staff-content::after {
-      content: '01';
-      position: absolute;
-      right: 24px;
-      top: 12px;
-      z-index: 0;
-      color: rgba(255,83,103,.055);
-      font: 900 clamp(100px,15vw,190px)/1 var(--display);
-      pointer-events: none;
-    }
-    .staff-slide:nth-child(2) .staff-content::after { content: '02'; }
-    .staff-slide:nth-child(3) .staff-content::after { content: '03'; }
-    .staff-slide:nth-child(4) .staff-content::after { content: '04'; }
-    .staff-slide:nth-child(5) .staff-content::after { content: '05'; }
-    .staff-slide:nth-child(6) .staff-content::after { content: '06'; }
-    .staff-content > * { position: relative; z-index: 1; }
-    .staff-index {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 8px 12px;
-      border: 1px solid rgba(255,83,103,.34);
-      border-radius: 999px;
-      color: #ff9ba6;
-      background: rgba(229,27,50,.10);
-      font-size: 12px;
-    }
-    .staff-index::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #ff5367; box-shadow: 0 0 0 5px rgba(255,83,103,.13),0 0 18px #ff5367; }
-    .staff-name {
-      margin-top: 19px;
-      margin-bottom: 10px;
-      color: #fff;
-      font-size: clamp(49px,6.6vw,82px);
-      line-height: .88;
-      letter-spacing: .025em;
-      text-shadow: 0 5px 24px rgba(229,27,50,.22);
-    }
-    .staff-slide.active .staff-name { animation: staffNameRedIn .78s cubic-bezier(.16,.8,.25,1) both; }
-    @keyframes staffNameRedIn {
-      0% { opacity: 0; transform: translate3d(34px,10px,0) scale(.94); filter: blur(10px); letter-spacing: .16em; }
-      68% { opacity: 1; transform: translate3d(-4px,0,0) scale(1.015); filter: blur(0); }
-      100% { transform: translate3d(0,0,0) scale(1); letter-spacing: .025em; }
-    }
-    .staff-role { color: #ff98a3; letter-spacing: .16em; }
-    .staff-rule { width: 86px; height: 4px; margin: 23px 0 25px; border-radius: 99px; background: linear-gradient(90deg,#ff6678,#c90827,transparent); box-shadow: 0 0 18px rgba(229,27,50,.35); }
-    .staff-phone-label { color: #c48b95; }
-    .staff-phone {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: clamp(27px,3.2vw,36px);
-      letter-spacing: .035em;
-      transition: color .2s ease, transform .2s ease;
-    }
-    .staff-phone:hover { color: #ff8996; transform: translateX(4px); }
-    .staff-email { color: #d7b8be; }
-    .staff-actions {
-      position: relative;
-      width: 100%;
-      gap: 11px;
-      margin-top: 28px;
-    }
-    .staff-actions::before {
-      content: 'CONTACT THIS SALESPERSON';
-      flex: 0 0 100%;
-      margin-bottom: 1px;
-      color: #a77b83;
-      font-size: 9px;
-      font-weight: 900;
-      letter-spacing: .19em;
-    }
-    .staff-actions .btn {
-      min-height: 49px;
-      padding-inline: 19px;
-      border-radius: 13px;
-      font-size: 11px;
-      letter-spacing: .035em;
-    }
-    .staff-actions .btn-primary {
-      position: relative;
-      overflow: hidden;
-      animation: callGlow 2.8s ease-in-out infinite;
-    }
-    .staff-actions .btn-primary::after {
-      content: '';
-      position: absolute;
-      top: -30%; bottom: -30%; left: -80%; width: 40%;
-      transform: skewX(-24deg);
-      background: rgba(255,255,255,.34);
-      animation: buttonSweep 4.4s ease-in-out infinite;
-    }
-    @keyframes callGlow {
-      0%,100% { box-shadow: 0 9px 25px rgba(229,27,50,.20); }
-      50% { box-shadow: 0 12px 34px rgba(229,27,50,.42),0 0 0 5px rgba(229,27,50,.07); }
-    }
-    @keyframes buttonSweep { 0%,55% { left:-80%; } 82%,100% { left:140%; } }
-    .staff-actions .btn-whatsapp { color: #061b16; background: linear-gradient(110deg,#b8f6d0,#39ce82); box-shadow: 0 9px 25px rgba(57,206,130,.17); }
-    .staff-actions .btn-mail { border-color: rgba(255,130,145,.24); color: #f5dce0; background: rgba(255,255,255,.055); }
-    .staff-slide.active .staff-index { animation: staffDetailIn .55s .08s both; }
-    .staff-slide.active .staff-role { animation: staffDetailIn .58s .2s both; }
-    .staff-slide.active .staff-rule { animation: staffRuleIn .62s .26s both; transform-origin: left; }
-    .staff-slide.active .staff-phone-label { animation: staffDetailIn .58s .3s both; }
-    .staff-slide.active .staff-phone { animation: staffDetailIn .62s .36s both; }
-    .staff-slide.active .staff-email { animation: staffDetailIn .62s .42s both; }
-    .staff-slide.active .staff-actions { animation: staffDetailIn .65s .5s both; }
-    @keyframes staffDetailIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes staffRuleIn { from { opacity: 0; transform: scaleX(.15); } to { opacity: 1; transform: scaleX(1); } }
-    .slider-bottom { border-top-color: rgba(255,83,103,.18); background: rgba(9,5,9,.58); }
-    .slide-dot { background: #67414a; }
-    .slide-dot.active { width: 32px; background: linear-gradient(90deg,#ff8290,#c90827); box-shadow: 0 0 15px rgba(229,27,50,.42); }
-    .slide-counter { color: #ff9aa5; }
-    .staff-hint { color: #b58a91; }
-    .staff-hint::before { content: '↔  '; color: #ff6375; font-weight: 900; }
-    @media (max-width: 900px) {
-      .staff-slide { grid-template-columns: minmax(220px,.78fr) minmax(0,1fr); }
-      .staff-photo-wrap,.staff-photo { min-height: 390px; }
-    }
-    @media (max-width: 680px) {
-      .staff-section { padding-block: 72px 78px; }
-      .staff-slider { border-radius: 23px; margin-top: 23px; }
-      .staff-slide { grid-template-columns: 1fr; }
-      .staff-photo-wrap { height: 285px; min-height: 285px; }
-      .staff-photo { height: 285px; min-height: 285px; object-position: center 29%; }
-      .staff-photo-wrap::before { background: linear-gradient(0deg,rgba(18,6,11,.7),transparent 56%); }
-      .staff-photo-wrap::after { inset: 11px; border-radius: 15px; }
-      .staff-content { padding: 28px 22px 27px; }
-      .staff-content::after { top: 17px; right: 16px; font-size: 112px; }
-      .staff-name { max-width: 100%; font-size: clamp(49px,13vw,66px); overflow-wrap: anywhere; }
-      .staff-rule { margin: 18px 0 20px; }
-      .staff-phone { font-size: clamp(27px,8vw,34px); }
-      .staff-actions { display: grid; grid-template-columns: 1fr 1fr; }
-      .staff-actions::before { grid-column: 1 / -1; }
-      .staff-actions .btn { width: 100%; min-height: 48px; padding-inline: 10px; font-size: 10px; }
-      .slider-bottom { padding: 14px 15px; }
-      .slide-dots { gap: 6px; }
-      .slide-dot { width: 6px; height: 6px; }
-      .slide-dot.active { width: 24px; }
-    }
-    @media (max-width: 380px) {
-      .staff-photo-wrap,.staff-photo { height: 255px; min-height: 255px; }
-      .staff-content { padding-inline: 18px; }
-      .staff-name { font-size: 48px; }
-      .staff-actions { gap: 8px; }
-      .staff-actions .btn { font-size: 9px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .staff-actions .btn-primary, .staff-actions .btn-primary::after { animation: none !important; }
-    }
+    @media(max-width:390px){.product-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}.staff-visual{height:260px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <div class="top-strip">
-    <div class="container top-strip-inner">
-      <span><strong>Public Spare Parts</strong> &nbsp;·&nbsp; Branch 01</span>
-      <span>Automotive parts & essentials · Abu Dhabi, UAE</span>
-      <a href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener">Find our shop ↗</a>
+  <div class="topbar">
+    <div class="container">
+      <span>YOUR TRUSTED AUTOMOTIVE SPARE PARTS SHOP</span>
+      <span>Call us: <a href="tel:+97125554809">02 555 4809</a> &nbsp;·&nbsp; <a href="tel:+971529092126">+971 52 909 2126</a></span>
     </div>
   </div>
-
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Public Spare Parts Branch 1 home">
-        <span class="brand-mark">P</span>
-        <span class="brand-copy"><b>PUBLIC SPARE PARTS</b><span>Branch No. 01</span></span>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Public Spare Parts home">
+        <span class="brand-mark">P</span><span class="brand-name">PUBLIC SPARE PARTS<small>BRANCH 1 · UAE</small></span>
       </a>
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#products">What We Sell</a>
-        <a href="#oils">Oils & Coolant</a>
-        <a href="#team">Our Sales Team</a>
-        <a href="#contact">Contact</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#brands">VEHICLE BRANDS</a><a href="#products">OUR PRODUCTS</a><a href="#team">SALES TEAM</a><a href="#contact">CONTACT</a>
       </nav>
-      <a class="nav-call" href="tel:+97125554809">Call Branch <span>↗</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <a class="nav-cta" href="#team">CONTACT SALES <span>↗</span></a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-photos" aria-hidden="true">
-        <img class="active" src="assets/shop/shop-01.jpg" alt="" />
-        <img src="assets/shop/shop-02.jpg" alt="" />
-      </div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="branch-pill"><i></i> Your parts partner in Abu Dhabi · Branch 01</span>
-          <h1>
-            <span class="line"><span>THE RIGHT</span></span>
-            <span class="line"><span>PART. <em>EVERY</em></span></span>
-            <span class="line"><span>TIME.</span></span>
-          </h1>
-          <p class="hero-lead">A wide selection of automotive spare parts and everyday essentials for Toyota, Nissan, Mitsubishi and Korean vehicles — backed by a helpful sales team ready to assist. Ask us about genuine, aftermarket and duplicate replacement parts.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#team">Contact a salesperson <span>↗</span></a>
-            <a class="btn btn-outline" href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener">Get shop directions <span>⌖</span></a>
-          </div>
-          <div class="hero-stats">
-            <div class="hero-stat"><b>04+</b><span>Vehicle ranges</span></div>
-            <div class="hero-stat"><b>06</b><span>Sales contacts</span></div>
-            <div class="hero-stat"><b>01</b><span>Branch location</span></div>
-          </div>
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <div class="eyebrow">PUBLIC SPARE PARTS · BRANCH 1</div>
+        <h1>THE RIGHT PART.<br><span>THE RIGHT WAY.</span></h1>
+        <p>Your parts partner for Toyota, Nissan, Mitsubishi and Korean vehicles. Explore our range of engine parts, batteries, oils, coolant and more — and contact our sales team directly.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#team">FIND YOUR SALES PERSON <span>→</span></a>
+          <a class="btn btn-outline" href="#products">EXPLORE PRODUCTS</a>
         </div>
-        <aside class="hero-side">
-          <div class="feature-panel">
-            <div class="feature-top"><small>What you can find here</small><span>PSP / 01</span></div>
-            <h3>Parts that keep you moving.</h3>
-            <p>From engine internals to maintenance products, speak with our team about the parts you need.</p>
-            <div class="feature-list">
-              <div class="feature-row"><span class="feature-check">✓</span> Engine pistons, rings & full kits</div>
-              <div class="feature-row"><span class="feature-check">✓</span> Batteries, oils & coolant</div>
-              <div class="feature-row"><span class="feature-check">✓</span> Genuine, aftermarket & duplicate parts</div>
-            </div>
-          </div>
-        </aside>
-      </div>
-      <div class="hero-decoration" aria-hidden="true"></div>
-    </section>
-
-    <section class="vehicle-strip" aria-label="Vehicle brands">
-      <div class="container vehicle-inner">
-        <div class="vehicle-label">Parts for popular vehicle ranges</div>
-        <div class="vehicle-brands"><span>TOYOTA</span><span>NISSAN</span><span>MITSUBISHI</span><span>KOREAN</span></div>
+        <div class="hero-note"><strong>PUBLIC SPARE PARTS BR.1</strong> &nbsp;·&nbsp; Automotive parts and supplies</div>
       </div>
     </section>
 
-    <section class="products-section" id="products">
+    <div class="ticker" aria-label="Our products">
+      <div class="ticker-track"><span>TOYOTA</span><b>✦</b><span>NISSAN</span><b>✦</b><span>MITSUBISHI</span><b>✦</b><span>KOREAN VEHICLES</span><b>✦</b><span>ENGINE PARTS</span><b>✦</b><span>BATTERIES</span><b>✦</b><span>ENGINE OILS</span><b>✦</b><span>COOLANT</span><b>✦</b><span>TOYOTA</span><b>✦</b><span>NISSAN</span><b>✦</b><span>MITSUBISHI</span><b>✦</b><span>KOREAN VEHICLES</span><b>✦</b><span>ENGINE PARTS</span><b>✦</b><span>BATTERIES</span><b>✦</b><span>ENGINE OILS</span><b>✦</b><span>COOLANT</span><b>✦</b></div>
+    </div>
+
+    <section id="brands">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Our product range</span>
-          <h2>What we sell</h2>
-          <p>Explore our main product categories. Contact the sales team for part availability, vehicle fitment and current options.</p>
+          <div><div class="kicker">Vehicle coverage</div><h2>PARTS FOR YOUR<br>VEHICLE BRAND</h2></div>
+          <p>Browse our main vehicle categories. Contact our sales team with your vehicle model and required part to check availability.</p>
         </div>
-        <div class="products-grid">
-          <article class="product-card reveal">
-            <span class="product-number">01</span>
-            <div class="product-icon"><svg viewBox="0 0 24 24"><path d="M5 7h14l1 4v8H4v-8l1-4Z"/><path d="M8 7V4h8v3M7 12h10M8 16h.01M16 16h.01"/></svg></div>
-            <h3>Engine parts</h3>
-            <p>Pistons, piston rings, engine full kits and other engine components.</p>
-          </article>
-          <article class="product-card reveal">
-            <span class="product-number">02</span>
-            <div class="product-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M8 12h3m2 0h3m-5-2v4m4-4v4"/></svg></div>
-            <h3>Batteries</h3>
-            <p>Automotive batteries and replacement options for your vehicle.</p>
-          </article>
-          <article class="product-card reveal">
-            <span class="product-number">03</span>
-            <div class="product-icon"><svg viewBox="0 0 24 24"><path d="M12 3c2.2 3.2 6 6.2 6 10a6 6 0 1 1-12 0c0-3.8 3.8-6.8 6-10Z"/><path d="M9 14c.4 1.4 1.3 2.2 2.8 2.5"/></svg></div>
-            <h3>Engine oils</h3>
-            <p>Castrol, ADNOC, TotalEnergies and Shell oils in multiple grades.</p>
-          </article>
-          <article class="product-card reveal">
-            <span class="product-number">04</span>
-            <div class="product-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="5"/></svg></div>
-            <h3>Coolant</h3>
-            <p>ACDelco and ProGuard coolant products for vehicle cooling systems.</p>
-          </article>
+        <div class="brands-grid">
+          <a class="brand-card reveal" href="#team"><strong>TOYOTA</strong><small>Genuine-style & replacement parts</small><span class="arrow">↗</span></a>
+          <a class="brand-card reveal" href="#team"><strong>NISSAN</strong><small>Parts for a wide range of models</small><span class="arrow">↗</span></a>
+          <a class="brand-card reveal" href="#team"><strong>MITSUBISHI</strong><small>Engine and vehicle components</small><span class="arrow">↗</span></a>
+          <a class="brand-card reveal" href="#team"><strong>KOREAN</strong><small>Hyundai, Kia and more</small><span class="arrow">↗</span></a>
         </div>
-        <div class="product-note reveal"><b>Need a specific part?</b><span>Share your vehicle make, model, year and part requirement with one of our sales staff. We can help you check the right option.</span></div>
       </div>
     </section>
 
-    <section class="fluids-section" id="oils">
-      <div class="container fluids-layout">
-        <div class="fluid-visual reveal" aria-label="Illustration of an engine oil container">
-          <div class="oil-can"><span>FOR YOUR ENGINE</span></div>
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="kicker">What we sell</div><h2>PARTS & PRODUCTS</h2></div>
+          <p>From engine components to everyday automotive essentials, speak with our team for product details, availability and suitable options.</p>
         </div>
-        <div class="fluids-content reveal">
-          <div class="section-head">
-            <span class="eyebrow">Maintenance essentials</span>
-            <h2>Oils & coolant</h2>
-            <p>Choose from a selection of engine oil brands and coolant products. Different oil grades are available — ask our team for the suitable grade for your vehicle.</p>
-          </div>
-          <div class="brand-chips" aria-label="Engine oil brands">
-            <span class="brand-chip">Castrol</span>
-            <span class="brand-chip">ADNOC</span>
-            <span class="brand-chip">TotalEnergies</span>
-            <span class="brand-chip">Shell</span>
-          </div>
-          <div class="fluid-types"><span>Multiple oil grades</span><span>ACDelco coolant</span><span>ProGuard coolant</span></div>
+        <div class="product-grid">
+          <article class="product reveal"><div class="product-icon">⚙</div><h3>ENGINE PARTS</h3><p>Engine pistons, piston rings, complete engine kits and other engine components.</p></article>
+          <article class="product reveal"><div class="product-icon">🔋</div><h3>BATTERIES</h3><p>Automotive batteries for a range of vehicle requirements.</p></article>
+          <article class="product reveal"><div class="product-icon">🛢</div><h3>ENGINE OILS</h3><p>Castrol, ADNOC, Total and Shell engine oils in different grades.</p></article>
+          <article class="product reveal"><div class="product-icon">💧</div><h3>COOLANT</h3><p>ACDelco and ProGuard coolant products.</p></article>
+          <article class="product reveal"><div class="product-icon">🔧</div><h3>DUPLICATE PARTS</h3><p>Replacement and duplicate spare parts for supported vehicle brands.</p></article>
+          <article class="product reveal"><div class="product-icon">🚘</div><h3>MORE SPARE PARTS</h3><p>Ask our sales team about the part you need for your vehicle.</p></article>
         </div>
+        <div class="oil-strip reveal"><span>CASTROL</span><span>ADNOC</span><span>TOTAL</span><span>SHELL</span><span>ACDELCO</span><span>PROGUARD</span></div>
       </div>
     </section>
 
     <section class="staff-section" id="team">
       <div class="container">
-        <div class="staff-head-row">
-          <div class="section-head reveal">
-            <span class="eyebrow">People who can help</span>
-            <h2>Meet our sales team</h2>
-            <p>Choose a salesperson and contact them directly. Swipe on mobile or use the arrows to browse the team.</p>
+        <div class="section-head reveal">
+          <div><div class="kicker">Here to help</div><h2>MEET OUR SALES TEAM</h2></div>
+          <p>Choose a sales person to call or message directly on WhatsApp. We’re ready to help with your spare-parts enquiry.</p>
+        </div>
+        <div class="staff-wrap">
+          <div class="staff-intro reveal">
+            <div><div class="kicker">Direct contact</div><h2>YOUR PART.<br>YOUR PERSON.</h2><p>Skip the search. Select a team member and get in touch directly about your parts requirement.</p></div>
+            <div class="staff-count">06<small>SALES CONTACTS</small></div>
           </div>
-          <div class="slider-controls reveal" aria-label="Salesperson slides">
-            <button class="slider-arrow" id="prevStaff" aria-label="Previous salesperson">←</button>
-            <button class="slider-arrow" id="nextStaff" aria-label="Next salesperson">→</button>
+          <div class="reveal">
+            <article class="staff-card" aria-live="polite">
+              <div class="staff-visual" id="staffVisual"></div>
+              <div class="staff-info">
+                <div class="staff-role">PUBLIC SPARE PARTS · SALES TEAM</div>
+                <h3 id="staffName">MUHAMMED SHIHAB</h3>
+                <div class="staff-contact" id="staffPhone">☎ <a href="tel:+971521483700">+971 52 148 3700</a></div>
+                <div class="staff-contact" id="staffEmail">✉ <a href="mailto:shihabahlan@icloud.com">shihabahlan@icloud.com</a></div>
+                <div class="staff-actions" id="staffActions">
+                  <a class="call-btn" id="callLink" href="tel:+971521483700">☎ CALL NOW</a>
+                  <a class="wa-btn" id="waLink" href="https://wa.me/971521483700" target="_blank" rel="noopener">◉ WHATSAPP</a>
+                </div>
+              </div>
+            </article>
+            <div class="staff-controls">
+              <div class="dots" id="staffDots" aria-label="Select sales person"></div>
+              <div class="arrows"><button class="arrow-btn" id="prevStaff" aria-label="Previous sales person">←</button><button class="arrow-btn" id="nextStaff" aria-label="Next sales person">→</button></div>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="staff-slider reveal" id="staffSlider" aria-roledescription="carousel" aria-label="Sales team">
-          <div class="staff-track" id="staffTrack">
-            <article class="staff-slide active" data-name="Muhammed Shihab" aria-label="1 of 6: Muhammed Shihab">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/shihab.jpg" alt="Muhammed Shihab" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 01</span><h3 class="staff-name">Muhammed Shihab</h3><span class="staff-role">Sales Executive</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971521483700">+971 52 148 3700</a>
-                <a class="staff-email" href="mailto:shihabahlan@icloud.com">shihabahlan@icloud.com</a>
-                <a class="staff-email" href="https://shihabp-dot.github.io/shihabp" target="_blank" rel="noopener">shihabp-dot.github.io/shihabp ↗</a>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971521483700">Call Shihab ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971521483700" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-mail" href="mailto:shihabahlan@icloud.com">Email</a><a class="btn btn-mail" href="https://shihabp-dot.github.io/shihabp" target="_blank" rel="noopener">Website</a></div>
-              </div>
-            </article>
-
-            <article class="staff-slide" data-name="Shaheem" aria-label="2 of 6: Shaheem">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/shaheem.webp" alt="Shaheem" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 02</span><h3 class="staff-name">Shaheem</h3><span class="staff-role">Sales Staff</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971589371182">+971 58 937 1182</a>
-                <span class="staff-email">Email not listed</span>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971589371182">Call Shaheem ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971589371182" target="_blank" rel="noopener">WhatsApp</a></div>
-              </div>
-            </article>
-
-            <article class="staff-slide" data-name="Esmat" aria-label="3 of 6: Esmat">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/esmat.webp" alt="Esmat" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 03</span><h3 class="staff-name">Esmat</h3><span class="staff-role">Sales Staff</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971563740709">+971 56 374 0709</a>
-                <span class="staff-email">Email not listed</span>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971563740709">Call Esmat ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971563740709" target="_blank" rel="noopener">WhatsApp</a></div>
-              </div>
-            </article>
-
-            <article class="staff-slide" data-name="Nasrudheen" aria-label="4 of 6: Nasrudheen">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/nasrudheen.jpg" alt="Nasrudheen" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 04</span><h3 class="staff-name">Nasrudheen</h3><span class="staff-role">Sales Staff</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971557906713">+971 55 790 6713</a>
-                <span class="staff-email">Email not listed</span>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971557906713">Call Nasrudheen ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971557906713" target="_blank" rel="noopener">WhatsApp</a></div>
-              </div>
-            </article>
-
-            <article class="staff-slide" data-name="Anzar" aria-label="5 of 6: Anzar">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/anzar.jpg" alt="Anzar" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 05</span><h3 class="staff-name">Anzar</h3><span class="staff-role">Sales Staff</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971508243258">+971 50 824 3258</a>
-                <span class="staff-email">Email not listed</span>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971508243258">Call Anzar ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971508243258" target="_blank" rel="noopener">WhatsApp</a></div>
-              </div>
-            </article>
-
-            <article class="staff-slide" data-name="Sultan" aria-label="6 of 6: Sultan">
-              <div class="staff-photo-wrap">
-                <div class="photo-placeholder"><svg viewBox="0 0 80 80"><circle cx="40" cy="27" r="13"/><path d="M15 72c2-17 11-26 25-26s23 9 25 26"/></svg><span>Photo coming soon</span></div>
-                <img class="staff-photo" src="assets/staff/sultan.jpg" alt="Sultan" />
-              </div>
-              <div class="staff-content">
-                <span class="staff-index">SALES TEAM / 06</span><h3 class="staff-name">Sultan</h3><span class="staff-role">Sales Staff</span>
-                <div class="staff-rule"></div><span class="staff-phone-label">Call directly</span><a class="staff-phone" href="tel:+971547982596">+971 54 798 2596</a>
-                <span class="staff-email">Email not listed</span>
-                <div class="staff-actions"><a class="btn btn-primary" href="tel:+971547982596">Call Sultan ↗</a><a class="btn btn-whatsapp" href="https://wa.me/971547982596" target="_blank" rel="noopener">WhatsApp</a></div>
-              </div>
-            </article>
-          </div>
-          <div class="slider-bottom"><div class="slide-dots" id="slideDots" aria-label="Choose salesperson"></div><span class="slide-counter" id="slideCounter">01 / 06</span></div>
+    <section class="shop-section" id="shop">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="kicker">Visit our shop</div><h2>WELCOME TO<br>PUBLIC SPARE PARTS</h2></div>
+          <p>Visit Public Spare Parts, Branch 1. Our team can help you find the parts and products you need.</p>
         </div>
-        <p class="staff-hint">On a phone? Swipe left or right on the staff card to change salesperson.</p>
+        <div class="shop-photo-grid">
+          <div class="shop-photo reveal"><img src="assets/shop-wide.webp" alt="Public Spare Parts shop exterior"><span>PUBLIC SPARE PARTS · BRANCH 1</span></div>
+          <div class="shop-photo reveal"><img src="assets/shop-front.webp" alt="Public Spare Parts shop front"><span>YOUR AUTOMOTIVE PARTS PARTNER</span></div>
+        </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Talk to the branch</span>
-          <h2>Visit or contact us</h2>
-          <p>Reach Public Spare Parts, Branch 1, for shop enquiries or directions.</p>
+          <div><div class="kicker">Get in touch</div><h2>LET'S FIND YOUR PART</h2></div>
+          <p>Call the shop or visit us at Branch 1. You can also contact any sales person directly using the team slider above.</p>
         </div>
         <div class="contact-grid">
-          <article class="contact-card reveal">
-            <span class="contact-icon">☎</span><h3>Call the shop</h3><p>For general branch enquiries, contact our shop team directly.</p>
-            <div class="contact-actions"><a class="btn btn-primary" href="tel:+97125554809">02 555 4809</a><a class="btn btn-outline" href="tel:+971529092126">+971 52 909 2126</a></div>
-          </article>
-          <article class="contact-card reveal">
-            <span class="contact-icon">✉</span><h3>Contact Shihab</h3><p>For direct sales enquiries, reach Muhammed Shihab by phone or email.</p>
-            <div class="contact-actions"><a class="btn btn-primary" href="tel:+971521483700">Call Shihab</a><a class="btn btn-outline" href="mailto:shihabahlan@icloud.com">Send email</a><a class="btn btn-outline" href="https://shihabp-dot.github.io/shihabp" target="_blank" rel="noopener">Profile website ↗</a></div>
-          </article>
-          <article class="contact-card map-card reveal">
-            <div><span class="contact-icon">⌖</span><h3>Find Branch 01</h3><p>Open the shop location in Google Maps and get directions to Public Spare Parts, Branch 1.</p></div>
-            <a class="btn btn-primary" href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener">Open Google Maps ↗</a>
-          </article>
+          <div class="contact-panel reveal">
+            <h3>SHOP CONTACT</h3>
+            <div class="contact-row"><span class="contact-icon">☎</span><div><small>LANDLINE</small><a href="tel:+97125554809">02 555 4809</a></div></div>
+            <div class="contact-row"><span class="contact-icon">◉</span><div><small>MOBILE</small><a href="tel:+971529092126">+971 52 909 2126</a></div></div>
+            <a class="map-btn" href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener">OPEN SHOP LOCATION ↗</a>
+          </div>
+          <div class="contact-panel reveal">
+            <h3>BRANCH INFORMATION</h3>
+            <div class="contact-row"><span class="contact-icon">⌖</span><div><small>SHOP NAME</small><strong>Public Spare Parts</strong></div></div>
+            <div class="contact-row"><span class="contact-icon">▣</span><div><small>BRANCH</small><strong>Branch 1</strong></div></div>
+            <div class="contact-row"><span class="contact-icon">⌘</span><div><small>WEBSITE</small><a href="https://shihabp-dot.github.io/shihabp" target="_blank" rel="noopener">shihabp-dot.github.io/shihabp</a></div></div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="sound-bar" id="soundBar">
-    <button class="sound-toggle" id="soundToggle" aria-label="Play background music" aria-pressed="false">▶</button>
-    <div class="sound-copy"><b>Branch soundtrack</b><span id="soundStatus">Tap to play music</span></div>
-    <div class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  </div>
-  <!-- Add your soundtrack as assets/audio/branch-bgm.mp3. The loop attribute repeats it continuously. -->
-  <audio id="backgroundMusic" src="assets/audio/branch-bgm.mp3" loop preload="none"></audio>
+  <footer><div class="container footer-inner"><span><strong>PUBLIC SPARE PARTS · BRANCH 1</strong> &nbsp;|&nbsp; Automotive spare parts</span><span>© <span id="year"></span> Public Spare Parts. All rights reserved.</span></div></footer>
 
-  <footer>
-    <div class="container footer-inner">
-      <span><strong>PUBLIC SPARE PARTS · BRANCH 01</strong><br />Automotive spare parts · Abu Dhabi, UAE</span>
-      <div class="footer-links"><a href="#products">Products</a><a href="#team">Sales team</a><a href="#contact">Contact</a><a href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener">Location ↗</a></div>
-      <span>© <span id="year"></span> Public Spare Parts</span>
-    </div>
-  </footer>
+  <audio id="bgMusic" src="assets/background-music.mp3" loop preload="metadata"></audio>
+  <button class="music-control" id="musicToggle" aria-label="Play background music"><span class="music-icon" id="musicIcon">♫</span><span id="musicText">PLAY MUSIC</span></button>
 
   <script>
+    const staff = [
+      {name:"MUHAMMED SHIHAB",phone:"0521483700",display:"+971 52 148 3700",email:"shihabahlan@icloud.com",photo:"assets/shihab.webp"},
+      {name:"SHAHEEM",phone:"0589371182",display:"+971 58 937 1182",email:"",photo:"assets/shaheem.webp"},
+      {name:"ESMAT",phone:"0563740709",display:"+971 56 374 0709",email:"",photo:"assets/esmat.webp"},
+      {name:"NASRUDHEEN",phone:"0557906713",display:"+971 55 790 6713",email:"",photo:""},
+      {name:"ANZAR",phone:"0508243258",display:"+971 50 824 3258",email:"",photo:""},
+      {name:"SULTAN",phone:"0547982596",display:"+971 54 798 2596",email:"",photo:""}
+    ];
+    let current=0;
+    const visual=document.getElementById("staffVisual"), nameEl=document.getElementById("staffName"),
+      phoneEl=document.getElementById("staffPhone"), emailEl=document.getElementById("staffEmail"),
+      callLink=document.getElementById("callLink"), waLink=document.getElementById("waLink"), dots=document.getElementById("staffDots");
+    function renderStaff(index){
+      current=(index+staff.length)%staff.length;
+      const person=staff[current];
+      visual.innerHTML=person.photo
+        ? `<img src="${person.photo}" alt="${person.name}">`
+        : `<div class="blank-photo" aria-label="No staff photo provided"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c.5-4.3 3.3-6.5 8-6.5s7.5 2.2 8 6.5"/></svg></div><span class="photo-label">PHOTO NOT PROVIDED</span>`;
+      nameEl.textContent=person.name;
+      phoneEl.innerHTML=`☎ <a href="tel:+971${person.phone.replace(/^0/,'')}">${person.display}</a>`;
+      emailEl.innerHTML=person.email?`✉ <a href="mailto:${person.email}">${person.email}</a>`:"✉ Email not provided";
+      callLink.href=`tel:+971${person.phone.replace(/^0/,'')}`;
+      waLink.href=`https://wa.me/971${person.phone.replace(/^0/,'')}`;
+      dots.innerHTML=staff.map((s,i)=>`<button class="dot ${i===current?'active':''}" aria-label="Show ${s.name}" data-index="${i}"></button>`).join("");
+      dots.querySelectorAll("button").forEach(btn=>btn.addEventListener("click",()=>renderStaff(Number(btn.dataset.index))));
+    }
+    document.getElementById("prevStaff").addEventListener("click",()=>renderStaff(current-1));
+    document.getElementById("nextStaff").addEventListener("click",()=>renderStaff(current+1));
+    renderStaff(0);
+    // Swipe support for the staff card on touch screens
+    let touchStart=0;
+    visual.addEventListener("touchstart",e=>touchStart=e.changedTouches[0].screenX,{passive:true});
+    visual.addEventListener("touchend",e=>{const dx=e.changedTouches[0].screenX-touchStart;if(Math.abs(dx)>45)renderStaff(current+(dx<0?1:-1));},{passive:true});
     // Mobile navigation
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
-    menuToggle.addEventListener('click', () => {
-      const open = navLinks.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(open));
-      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-      menuToggle.textContent = open ? '✕' : '☰';
+    document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
+    document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+    // Reveal-on-scroll animations
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    // User-initiated background music (browsers may block autoplay)
+    const music=document.getElementById("bgMusic"),musicBtn=document.getElementById("musicToggle");
+    musicBtn.addEventListener("click",async()=>{
+      if(music.paused){try{await music.play();musicBtn.classList.add("playing");document.getElementById("musicText").textContent="PAUSE MUSIC";musicBtn.setAttribute("aria-label","Pause background music")}catch(e){document.getElementById("musicText").textContent="TAP TO PLAY"}}
+      else{music.pause();musicBtn.classList.remove("playing");document.getElementById("musicText").textContent="PLAY MUSIC";musicBtn.setAttribute("aria-label","Play background music")}
     });
-    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Open navigation');
-      menuToggle.textContent = '☰';
-    }));
-
-    // Shop background photo crossfade. If a photo has not been added yet, retain the CSS background.
-    const heroPhotos = [...document.querySelectorAll('.hero-photos img')];
-    heroPhotos.forEach(img => img.addEventListener('error', () => { img.hidden = true; }));
-    let photoIndex = 0;
-    if (heroPhotos.length > 1) {
-      window.setInterval(() => {
-        const available = heroPhotos.filter(img => !img.hidden && img.complete && img.naturalWidth > 0);
-        if (available.length < 2) return;
-        heroPhotos[photoIndex].classList.remove('active');
-        photoIndex = (photoIndex + 1) % heroPhotos.length;
-        while (heroPhotos[photoIndex].hidden || !heroPhotos[photoIndex].naturalWidth) photoIndex = (photoIndex + 1) % heroPhotos.length;
-        heroPhotos[photoIndex].classList.add('active');
-      }, 7000);
-    }
-
-    // Staff images: keep the neutral portrait placeholder if no image exists for a salesperson.
-    document.querySelectorAll('.staff-photo').forEach(img => {
-      const placeholder = img.parentElement.querySelector('.photo-placeholder');
-      const showPhoto = () => { if (placeholder) placeholder.style.display = 'none'; };
-      const showPlaceholder = () => { img.style.display = 'none'; if (placeholder) placeholder.style.display = 'grid'; };
-      img.addEventListener('load', showPhoto);
-      img.addEventListener('error', showPlaceholder);
-      if (img.complete && img.naturalWidth > 0) showPhoto();
-    });
-
-    // Touch-friendly staff carousel with auto-advance, arrows and position dots.
-    const track = document.getElementById('staffTrack');
-    const slides = [...track.querySelectorAll('.staff-slide')];
-    const dotsWrap = document.getElementById('slideDots');
-    const counter = document.getElementById('slideCounter');
-    const slider = document.getElementById('staffSlider');
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let currentSlide = 0;
-    let autoSlide;
-    slides.forEach((slide, index) => {
-      const dot = document.createElement('button');
-      dot.type = 'button';
-      dot.className = 'slide-dot' + (index === 0 ? ' active' : '');
-      dot.setAttribute('aria-label', `Show ${slide.dataset.name}`);
-      dot.addEventListener('click', () => goToSlide(index, true));
-      dotsWrap.appendChild(dot);
-    });
-    const dots = [...dotsWrap.querySelectorAll('.slide-dot')];
-    function goToSlide(index, userAction = false) {
-      currentSlide = (index + slides.length) % slides.length;
-      track.style.transform = `translateX(-${currentSlide * 100}%)`;
-      slides.forEach((slide, i) => {
-        slide.classList.toggle('active', i === currentSlide);
-        slide.setAttribute('aria-hidden', String(i !== currentSlide));
-      });
-      dots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === currentSlide);
-        dot.setAttribute('aria-current', i === currentSlide ? 'true' : 'false');
-      });
-      counter.textContent = `${String(currentSlide + 1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;
-      if (userAction) restartAutoSlide();
-    }
-    function restartAutoSlide() {
-      window.clearInterval(autoSlide);
-      if (!reduceMotion) autoSlide = window.setInterval(() => goToSlide(currentSlide + 1), 6500);
-    }
-    document.getElementById('prevStaff').addEventListener('click', () => goToSlide(currentSlide - 1, true));
-    document.getElementById('nextStaff').addEventListener('click', () => goToSlide(currentSlide + 1, true));
-    slider.addEventListener('mouseenter', () => window.clearInterval(autoSlide));
-    slider.addEventListener('mouseleave', restartAutoSlide);
-    slider.addEventListener('focusin', () => window.clearInterval(autoSlide));
-    slider.addEventListener('focusout', restartAutoSlide);
-    let touchStartX = 0;
-    let touchStartY = 0;
-    slider.addEventListener('touchstart', event => {
-      touchStartX = event.changedTouches[0].clientX;
-      touchStartY = event.changedTouches[0].clientY;
-      window.clearInterval(autoSlide);
-    }, {passive:true});
-    slider.addEventListener('touchend', event => {
-      const dx = event.changedTouches[0].clientX - touchStartX;
-      const dy = event.changedTouches[0].clientY - touchStartY;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) goToSlide(currentSlide + (dx < 0 ? 1 : -1), true);
-      else restartAutoSlide();
-    }, {passive:true});
-    goToSlide(0);
-    restartAutoSlide();
-
-    // Background soundtrack. Browsers require a visitor tap before playing audio.
-    const audio = document.getElementById('backgroundMusic');
-    audio.loop = true; // Repeat the soundtrack continuously while it is playing.
-    const soundButton = document.getElementById('soundToggle');
-    const soundStatus = document.getElementById('soundStatus');
-    const soundBar = document.getElementById('soundBar');
-    audio.volume = 0.32;
-    soundButton.addEventListener('click', async () => {
-      if (audio.paused) {
-        try {
-          await audio.play();
-        } catch (error) {
-          soundStatus.textContent = 'Add assets/audio/branch-bgm.mp3';
-        }
-      } else {
-        audio.pause();
-      }
-    });
-    audio.addEventListener('play', () => {
-      soundButton.textContent = 'Ⅱ';
-      soundButton.setAttribute('aria-label', 'Pause background music');
-      soundButton.setAttribute('aria-pressed', 'true');
-      soundStatus.textContent = 'Music is playing';
-      soundBar.classList.add('playing');
-    });
-    audio.addEventListener('pause', () => {
-      soundButton.textContent = '▶';
-      soundButton.setAttribute('aria-label', 'Play background music');
-      soundButton.setAttribute('aria-pressed', 'false');
-      soundStatus.textContent = 'Tap to play music';
-      soundBar.classList.remove('playing');
-    });
-    audio.addEventListener('error', () => { soundStatus.textContent = 'Add assets/audio/branch-bgm.mp3'; });
-
-    // Gentle reveal on scroll.
-    const revealItems = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window && !reduceMotion) {
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {threshold: .12});
-      revealItems.forEach(item => observer.observe(item));
-    } else {
-      revealItems.forEach(item => item.classList.add('visible'));
-    }
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById("year").textContent=new Date().getFullYear();
   </script>
 </body>
 </html>
